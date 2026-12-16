@@ -1,0 +1,22 @@
+{
+  "experiment": "HDX-NULL-001",
+  "timestamp": "2026-09-15T05:47:04.343160",
+  "input_file": "results/example_null.json",
+  "N": 100000,
+  "Omega": 0.001,
+  "Tprep": 10.0,
+  "T_free": 2.0,
+  "calculation": {
+    "measured_odd_phase": 0.0,
+    "standard_odd_phase": 0.0,
+    "residual_phase": 0.0,
+    "sigma_stat": 1e-07,
+    "sigma_systematic": 0.0,
+    "sigma_total": 1e-07,
+    "Z": 0.0,
+    "abs_Z": 0.0
+  },
+  "status": "NULL_COMPATIBLE",
+  "new_physics_claim_allowed": false,
+  "replication_required": false
+}

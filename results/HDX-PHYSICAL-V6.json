@@ -1,0 +1,21 @@
+{
+  "experiment": "HDX-PHYSICAL-V6",
+  "source": "SIMULATION",
+  "N": 100000,
+  "Omega_test_rad_s": 0.001,
+  "Tprep_s": 10.0,
+  "T_free_s": 0.5,
+  "v_perp_m_s": 0.0001,
+  "odd_sensitivity_rad_per_rad_s": 805.2877645726879,
+  "phi_plus_measured": -39485875.418224454,
+  "phi_minus_measured": -39485877.028800204,
+  "phi_plus_standard": -39485875.41822347,
+  "phi_minus_standard": -39485877.028799,
+  "measured_odd_phase": 0.8052878752350807,
+  "standard_odd_phase": 0.8052877634763718,
+  "residual_phase": 1.1175870895385742e-07,
+  "error_phase": 7.071067811865476e-07,
+  "Z": 0.15805068191585261,
+  "status": "NULL_COMPATIBLE",
+  "physics_claim": "BLOCKED"
+}

@@ -1,0 +1,18 @@
+# --- Runtime / analysis (core/, analysis/, CLI) ---
+numpy>=2.0
+
+# --- Interactive dashboard (dashboard/app.py) ---
+streamlit>=1.37
+plotly>=5.24
+pandas>=2.2
+
+# --- Verification / dev ---
+pytest>=8.0
+ruff>=0.4
+
+# --- Legacy prototypes in archive/ only ---
+# Not imported by the active pipeline (archive/ is excluded from ruff and
+# pytest); uncomment only to run archived prototype code:
+# scipy>=1.13
+# matplotlib>=3.9
+# PyYAML>=6.0

@@ -1,0 +1,16 @@
+{
+  "experiment": "HDX-PHYSICAL-V6",
+  "mass_kg": 1.44316060e-25,
+  "lambda_laser_m": 780.241e-9,
+  "T_free_s": 0.5,
+  "Tprep_s": 10.0,
+  "g_m_s2": 9.80665,
+  "Omega_earth_rad_s": 7.292115e-5,
+  "Omega_test_rad_s": 0.001,
+  "N": 100000,
+  "sigma_phase_rad": 1e-6,
+  "v_perp_m_s": 1.0e-4,
+  "use_real_data": false,
+  "blind": true,
+  "injection": false
+}

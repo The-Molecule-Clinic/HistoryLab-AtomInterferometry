@@ -1,0 +1,54 @@
+
+======================================================================
+HISTORYLAB V6 — PHYSICAL ATOM INTERFEROMETER
+======================================================================
+
+SOURCE
+------
+SIMULATION
+
+EXPERIMENT
+----------
+HDX-PHYSICAL-V6
+
+N              = 100000
+Omega_test     = 1.000000000e-03 rad/s
+Tprep          = 10.000 s
+T_free         = 0.500 s
+sigma_phase    = 1.000e-06 rad
+
+----------------------------------------------------------------------
+STANDARD PHYSICS
+----------------------------------------------------------------------
+
+keff                    = 1.610575529145e+07 1/m
+phi(+Omega) standard    = -3.948587541822e+07 rad
+phi(-Omega) standard    = -3.948587702880e+07 rad
+standard odd phase     = 8.052877634764e-01 rad
+odd sensitivity         = 8.052877645727e+02 rad per (rad/s)
+
+----------------------------------------------------------------------
+MEASUREMENT
+----------------------------------------------------------------------
+
+phi(+Omega) measured    = -3.948587541822e+07 rad
+phi(-Omega) measured    = -3.948587702880e+07 rad
+
+measured odd phase      = 8.052878752351e-01 rad
+residual phase          = 1.117587089539e-07 rad
+error                   = 7.071067811865e-07 rad
+Z                       = 0.158051
+
+----------------------------------------------------------------------
+DECISION
+----------------------------------------------------------------------
+
+STATUS                  = NULL_COMPATIBLE
+PHYSICS CLAIM           = BLOCKED
+
+Important:
+A non-zero residual is NOT automatically new physics.
+The V6 pipeline requires independent systematic-error analysis,
+reversal tests, scaling tests and eventually real experimental data.
+
+======================================================================

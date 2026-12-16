@@ -1,0 +1,44 @@
+The experiment described in the HDX-PHYSICAL-V6 simulation is a high-precision atom interferometry test designed to probe potential deviations from standard physics, particularly in the context of phase measurements and sensitivity to rotation. Here’s a detailed breakdown of the key aspects:
+
+### Overview
+- **Objective**: The primary goal is to measure the phase difference induced by a small rotation (Ω) in an atom interferometer.
+- **Setup**:
+  - **Number of Trials (N)**: 100,000
+  - **Rotation Rate (Ω)**: \(1 \times 10^{-3} \, \text{rad/s}\)
+  - **Preparation Time (Tprep)**: 10 seconds
+  - **Free Evolution Time (T_free)**: 0.5 seconds
+  - **Phase Noise (σ_phase)**: \(1 \times 10^{-6} \, \text{rad}\)
+
+### Standard Physics Prediction
+- **Effective Wavevector (k_eff)**: \(1.610575529145 \times 10^7 \, \text{m}^{-1}\)
+- **Expected Phase Shifts**:
+  - \( \phi(+\Omega) \): \(-3.948587541822 \times 10^7 \, \text{rad}\)
+  - \( \phi(-\Omega) \): \(-3.948587702880 \times 10^7 \, \text{rad}\)
+  - **Odd Phase** (Difference in phase shifts): \(8.052877634764 \times 10^{-1} \, \text{rad}\)
+  - **Odd Sensitivity**: \(8.052877645727 \, \text{rad per (rad/s)}\)
+
+### Measurement Results
+- **Measured Phase Shifts**:
+  - \( \phi(+\Omega) \): \(-3.948587541822 \times 10^7 \, \text{rad}\)
+  - \( \phi(-\Omega) \): \(-3.948587702880 \times 10^7 \, \text{rad}\)
+  - **Measured Odd Phase**: \(8.052878752351 \times 10^{-1} \, \text{rad}\)
+- **Residual Phase**: \(1.117587089539 \times 10^{-7} \, \text{rad}\)
+- **Error**: \(7.071067811865 \times 10^{-7} \, \text{rad}\)
+- **Z-score**: 0.158051
+
+### Analysis and Interpretation
+- **Residual Phase**: The residual phase of \(1.117587089539 \times 10^{-7} \, \text{rad}\) is the difference between the measured odd phase and the standard physics prediction. This small deviation could be due to systematic errors or unaccounted-for effects.
+- **Error**: The error of \(7.071067811865 \times 10^{-7} \, \text{rad}\) is consistent with the residual phase, indicating that the measured data is within the expected range of the standard physics prediction.
+- **Z-score**: The Z-score of 0.158051 suggests that the observed deviation is within the statistical noise and does not provide strong evidence for new physics.
+
+### Conclusion
+- **Null Compatibility**: The experiment is consistent with the null hypothesis, meaning that the observed data does not significantly deviate from the standard physics predictions. This conclusion is based on the small residual phase and the low Z-score, which indicates that the deviation is within the expected statistical fluctuations.
+
+### Further Steps
+- **Systematic Error Analysis**: Conduct a detailed analysis of potential systematic errors, such as temperature fluctuations, magnetic field variations, and other environmental factors.
+- **Reversal Tests**: Perform the experiment with reversed rotation directions to ensure that the observed phase shifts are not due to systematic errors.
+- **Scaling Tests**: Vary the rotation rate and free evolution time to understand the scaling behavior of the phase shifts.
+- **Real Experimental Data**: Transition from simulation to real experimental data to validate the findings and ensure that the observed results are not simulation artifacts.
+
+By following these steps, you can further refine the experiment to rule out systematic errors and confirm the consistency with standard physics.
+

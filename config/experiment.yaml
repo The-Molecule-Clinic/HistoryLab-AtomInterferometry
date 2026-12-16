@@ -1,0 +1,31 @@
+experiment: HDX-PHYSICAL-001
+
+atom:
+  mass_amu: 87.0
+  k_eff: 16000000.0
+
+interferometer:
+  pulse_sequence: "pi/2-pi-pi/2"
+  T_free: 2.0
+
+environment:
+  g: 9.81
+  Omega_earth: 7.2921159e-5
+
+history:
+  Omega_values:
+    - 0.001
+    - 0.0
+    - -0.001
+  Tprep_values:
+    - 2.0
+    - 5.0
+    - 10.0
+    - 20.0
+
+statistics:
+  sigma_phase: 1.0e-6
+  artificial_history_signal: false
+
+analysis:
+  significance_threshold: 5.0

@@ -1,0 +1,19 @@
+HISTORYLAB — HDX-001
+============================================================================
+
+PURPOSE
+Test whether a residual remains after subtraction of the complete standard reference model.
+
+MAIN RESULT
+Residual = -7.074194818573e-10 rad
+Error    = 7.069653815985e-10 rad
+Z        = -1.000642
+
+STATUS = NULL_COMPATIBLE
+
+IMPORTANT:
+This computational experiment does not establish new physics.
+A candidate anomaly requires systematic reversal, blind analysis,
+scaling consistency and independent replication.
+
+Permutation p-value = 0.057471

@@ -1,0 +1,19 @@
+{
+  "experiment": "HDX-NULL-001",
+  "N": 100000,
+  "Omega": 0.001,
+  "Tprep": 10.0,
+  "T_free": 2.0,
+
+  "phi_plus": 0.0,
+  "phi_minus": 0.0,
+
+  "standard_plus": 0.0,
+  "standard_minus": 0.0,
+
+  "sigma_stat": 1.0e-7,
+  "sigma_laser": 0.0,
+  "sigma_magnetic": 0.0,
+  "sigma_rotation": 0.0,
+  "sigma_gradient": 0.0
+}
