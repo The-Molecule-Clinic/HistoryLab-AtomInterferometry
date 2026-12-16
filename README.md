@@ -1,5 +1,7 @@
 # HistoryLab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267750.svg)](https://doi.org/10.5281/zenodo.25267750)
+
 Вычислительный протокол **History Dependence Experiment (HDX)**: проверка
 гипотезы о том, остаётся ли воспроизводимый остаток (residual) после полного
 вычитания стандартной физической модели (гравитация + ротационный/Sagnac
