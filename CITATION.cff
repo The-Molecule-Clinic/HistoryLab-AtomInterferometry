@@ -9,6 +9,7 @@ abstract: >-
   pre-registered AIC/BIC status machine. All shipped datasets are Monte-Carlo
   simulations; no experimental data has been analyzed.
 version: 0.1.0
+doi: 10.5281/zenodo.25267750
 license: MIT
 date-released: "2026-12-16"
 authors:
