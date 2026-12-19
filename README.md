@@ -9,6 +9,20 @@
 вычитания стандартной физической модели (гравитация + ротационный/Sagnac
 вклад в интерферометре).
 
+## Quick Start
+
+Reproduce the HDX-001 synthetic null and signal-injection controls from the `v0.1.0` release. Use Python 3.11 or newer. No Ollama or GPU is needed.
+
+```bash
+git clone --branch v0.1.0 --depth 1 https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry.git
+cd HistoryLab-AtomInterferometry
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m analysis.published_benchmark
+```
+
+**Expected:** `ALL CHECKS PASSED`. Both AIC and BIC select the null model (`M0`) for the simulated null control and a non-null model when a synthetic signal is injected. `physics_claim` remains `BLOCKED`: this is a simulation check, not experimental validation.
+
 ## Главное правило
 
 Один вычислительный прогон **никогда не объявляет новую физику**.
