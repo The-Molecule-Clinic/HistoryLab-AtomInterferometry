@@ -15,6 +15,7 @@ date-released: "2026-12-16"
 authors:
   - given-names: Valerii
     family-names: Soboliev
+    orcid: https://orcid.org/0009-0005-1186-2137
     affiliation: The Molecule Clinic
 keywords:
   - atom interferometry
