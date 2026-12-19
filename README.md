@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267750.svg)](https://doi.org/10.5281/zenodo.25267750)
 
+**Author:** [Valerii Soboliev (ORCID)](https://orcid.org/0009-0005-1186-2137) · [Release v0.1.0](https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry/releases/tag/v0.1.0)
+
 Вычислительный протокол **History Dependence Experiment (HDX)**: проверка
 гипотезы о том, остаётся ли воспроизводимый остаток (residual) после полного
 вычитания стандартной физической модели (гравитация + ротационный/Sagnac
