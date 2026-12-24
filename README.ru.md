@@ -2,9 +2,11 @@
 
 [English README](README.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267750.svg)](https://doi.org/10.5281/zenodo.25267750)
+Архивные версии: [v0.2.0](https://doi.org/10.5281/zenodo.25600874), [v0.1.0](https://doi.org/10.5281/zenodo.25267750); [общий DOI всех версий](https://doi.org/10.5281/zenodo.25267749).
 
-**Author:** [Valerii Soboliev (ORCID)](https://orcid.org/0009-0005-1186-2137) · [Release v0.1.0](https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry/releases/tag/v0.1.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25600874.svg)](https://doi.org/10.5281/zenodo.25600874)
+
+**Author:** [Valerii Soboliev (ORCID)](https://orcid.org/0009-0005-1186-2137) · [Release v0.2.0](https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry/releases/tag/v0.2.0)
 
 Вычислительный протокол **History Dependence Experiment (HDX)**: проверка
 гипотезы о том, остаётся ли воспроизводимый остаток (residual) после полного
@@ -13,10 +15,10 @@
 
 ## Quick Start
 
-Reproduce the HDX-001 synthetic null and signal-injection controls from the `v0.1.0` release. Use Python 3.11 or newer. No Ollama or GPU is needed.
+Reproduce the HDX-001 synthetic null and signal-injection controls from the `v0.2.0` release. Use Python 3.11 or newer. No Ollama or GPU is needed.
 
 ```bash
-git clone --branch v0.1.0 --depth 1 https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry.git
+git clone --branch v0.2.0 --depth 1 https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry.git
 cd HistoryLab-AtomInterferometry
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt

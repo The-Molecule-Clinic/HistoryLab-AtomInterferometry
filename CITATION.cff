@@ -10,6 +10,7 @@ abstract: >-
   simulations. Separate numerical and ingestion checks on published
   Berkeley and AION data do not validate HDX-001 or establish a physical result.
 version: 0.2.0
+doi: 10.5281/zenodo.25600874
 license: MIT
 date-released: "2026-12-24"
 authors:

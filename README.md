@@ -1,8 +1,8 @@
 # HistoryLab
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267750.svg)](https://doi.org/10.5281/zenodo.25267750)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25600874.svg)](https://doi.org/10.5281/zenodo.25600874)
 
-**Author:** [Valerii Soboliev (ORCID)](https://orcid.org/0009-0005-1186-2137) · [Release v0.1.0](https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry/releases/tag/v0.1.0)
+**Author:** [Valerii Soboliev (ORCID)](https://orcid.org/0009-0005-1186-2137) · [Release v0.2.0](https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry/releases/tag/v0.2.0)
 
 [Русская версия](README.ru.md)
 
@@ -26,10 +26,10 @@ The downloader validates byte counts, MD5 and SHA-256. The 134.5 MB archive stay
 
 ## Quick Start
 
-Reproduce the HDX-001 synthetic null and signal-injection controls from the `v0.1.0` release. Use Python 3.11 or newer. No Ollama or GPU is needed.
+Reproduce the HDX-001 synthetic null and signal-injection controls from the `v0.2.0` release. Use Python 3.11 or newer. No Ollama or GPU is needed.
 
 ```bash
-git clone --branch v0.1.0 --depth 1 https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry.git
+git clone --branch v0.2.0 --depth 1 https://github.com/The-Molecule-Clinic/HistoryLab-AtomInterferometry.git
 cd HistoryLab-AtomInterferometry
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -100,6 +100,6 @@ The first three commands regenerate their corresponding outputs explicitly. The 
 
 ## Citation and license
 
-Use **Cite this repository** or [`CITATION.cff`](CITATION.cff) to cite the software. The archived release is [HistoryLab v0.1.0 on Zenodo](https://doi.org/10.5281/zenodo.25267750).
+Use **Cite this repository** or [`CITATION.cff`](CITATION.cff) to cite the software. Archived versions: [v0.2.0](https://doi.org/10.5281/zenodo.25600874), [v0.1.0](https://doi.org/10.5281/zenodo.25267750); [concept DOI for all versions](https://doi.org/10.5281/zenodo.25267749).
 
 Released under the [MIT License](LICENSE).
