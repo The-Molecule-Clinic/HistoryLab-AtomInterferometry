@@ -8,7 +8,21 @@
 
 HistoryLab implements **HDX-001**, a computational protocol for cold-atom interferometry. It tests whether an analysis can distinguish a synthetic signal linked to prior rotation from a null control after subtracting the predicted gravity and rotation response.
 
-**Scope:** The published release contains synthetic data only. It does not report an experimental result or a discovery of new physics.
+**Scope:** HDX-001 remains a synthetic computational protocol. Version 0.2.0 adds separate numerical and ingestion checks on published experimental data from UC Berkeley and Imperial College London (AION). It does not establish HDX-001, experimental false-discovery performance, or a discovery of new physics. External datasets are not shipped.
+
+## Public data numerical validation
+
+The [reproducible report](reports/public_data_validation_20261224/README.md) records verified data provenance and two scoped tests: 11 published Berkeley contrast observations for generic weighted least squares and information-criterion arithmetic; 11 AION CSVs with 135,686 rows (not independent experiments) for table ingestion and generic mean/error arithmetic. The results agree with independently computed numerical references. Missing domain-specific inputs are not replaced or interpreted as null outcomes.
+
+After installing requirements, download and verify exact public files using:
+
+```sh
+python -m analysis.fetch_public_data --dataset both
+python -m analysis.public_data_statistics_check
+python -m analysis.public_data_archive_check
+```
+
+The downloader validates byte counts, MD5 and SHA-256. The 134.5 MB archive stays outside Git.
 
 ## Quick Start
 

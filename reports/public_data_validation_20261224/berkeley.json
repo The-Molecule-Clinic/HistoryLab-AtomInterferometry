@@ -1,0 +1,27 @@
+{
+  "dataset_doi": "10.5281/zenodo.7187202",
+  "file": "Fig3a.csv",
+  "sha256": "bf525f36d5eb238314b3bf01257eb720a9dbacedc16a4e2871f0a868ce89bcc6",
+  "observations": 11,
+  "units": "dimensionless contrast",
+  "checks": [
+    {
+      "basis": "constant",
+      "wls_matches_decimal": true,
+      "aic_bic_arithmetic_matches_decimal": true
+    },
+    {
+      "basis": "row_index_control",
+      "wls_matches_decimal": true,
+      "aic_bic_arithmetic_matches_decimal": true
+    }
+  ],
+  "synthetic_status_controls": 5,
+  "experimental_status": "NOT_EVALUATED_INSUFFICIENT_HDX_INPUTS",
+  "limitations": [
+    "Published figure summaries, not independent raw measurements.",
+    "Author fit excluded; no physical model fitted.",
+    "AIC/BIC arithmetic only; domain-specific model selection not tested.",
+    "No phase residual, reversal pairs, systematic budget, or HDX claim."
+  ]
+}

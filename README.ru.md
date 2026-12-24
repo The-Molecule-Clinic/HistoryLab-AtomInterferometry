@@ -153,9 +153,7 @@ five phenomenological response models (M0–M4) by AIC/BIC under a
 ten-component systematic error budget that couples a residual gravity gradient
 to cloud position and velocity offsets. Verdicts are produced exclusively by a
 pre-registered status machine with a |Z| >= 5 discovery threshold.
-**Honest caveat: all datasets currently shipped in this repository are
-simulations (Monte-Carlo null controls); no experimental data has been
-analyzed, and every artifact is labeled `physics claim: BLOCKED`.**
+**HDX-001 остаётся вычислительным протоколом на синтетических данных; научная гипотеза экспериментально не подтверждена.** Версия 0.2.0 добавляет [отдельную численную проверку и проверку чтения опубликованных лабораторных данных](reports/public_data_validation_20261224/README.md) Berkeley и Imperial College London (AION). 11 измерений Berkeley и 11 таблиц AION (135 686 строк, не независимых экспериментов) используются только для проверки общей статистической арифметики. Сторонние датасеты не входят в репозиторий. Результат не устанавливает частоту ложных научных открытий; физические утверждения остаются BLOCKED.
 
 ## Установка
 

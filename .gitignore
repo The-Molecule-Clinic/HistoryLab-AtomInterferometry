@@ -11,3 +11,6 @@ venv/
 
 # macOS
 .DS_Store
+
+# Downloaded third-party datasets: local only, never ship with releases
+/data/external_zenodo_*/

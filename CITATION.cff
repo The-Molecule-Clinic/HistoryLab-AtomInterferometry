@@ -7,11 +7,11 @@ abstract: >-
   (Peters-Chung-Chu Metrologia 38, 25 (2001); Barrett et al. Comptes Rendus
   Physique 15, 875-883 (2014)), a 10-component systematic error budget and a
   pre-registered AIC/BIC status machine. All shipped datasets are Monte-Carlo
-  simulations; no experimental data has been analyzed.
-version: 0.1.0
-doi: 10.5281/zenodo.25267750
+  simulations. Separate numerical and ingestion checks on published
+  Berkeley and AION data do not validate HDX-001 or establish a physical result.
+version: 0.2.0
 license: MIT
-date-released: "2026-12-16"
+date-released: "2026-12-24"
 authors:
   - given-names: Valerii
     family-names: Soboliev
