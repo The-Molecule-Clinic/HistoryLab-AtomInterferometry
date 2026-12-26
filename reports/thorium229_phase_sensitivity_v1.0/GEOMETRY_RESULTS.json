@@ -1,0 +1,109 @@
+{
+  "N": 3834,
+  "grid_count": 19326,
+  "linear_fit_cadence_s": 21.180965638346848,
+  "mean_interval_s": 21.180869278615837,
+  "min_lt_0.8": 14,
+  "min_lt_0.5": 7,
+  "affected": [
+    {
+      "frequency_hz": 0.023600114063070082,
+      "min_response": 0.7756382490810192,
+      "max_response": 1.1825333699271794
+    },
+    {
+      "frequency_hz": 0.023602577533743247,
+      "min_response": 0.6577134055480711,
+      "max_response": 1.2519636537539287
+    },
+    {
+      "frequency_hz": 0.023605041004416415,
+      "min_response": 0.43803094124973146,
+      "max_response": 1.344666829869236
+    },
+    {
+      "frequency_hz": 0.02360750447508958,
+      "min_response": 0.4884312335170981,
+      "max_response": 1.3271906099657185
+    },
+    {
+      "frequency_hz": 0.023609967945762745,
+      "min_response": 0.7760037600233305,
+      "max_response": 1.182293564353987
+    },
+    {
+      "frequency_hz": 0.023614894887109078,
+      "min_response": 0.7701448831804937,
+      "max_response": 1.1861183637841395
+    },
+    {
+      "frequency_hz": 0.04720509005334366,
+      "min_response": 0.5817049926198266,
+      "max_response": 1.012682863880676
+    },
+    {
+      "frequency_hz": 0.04720755352401682,
+      "min_response": 0.3439969513710088,
+      "max_response": 0.9500253823082687
+    },
+    {
+      "frequency_hz": 0.04721001699468999,
+      "min_response": 0.28147763178077967,
+      "max_response": 0.7879342310376101
+    },
+    {
+      "frequency_hz": 0.04721248046536315,
+      "min_response": 0.1939010155547289,
+      "max_response": 0.75306208742771
+    },
+    {
+      "frequency_hz": 0.04721494393603632,
+      "min_response": 0.2817618698012814,
+      "max_response": 0.8667710189169621
+    },
+    {
+      "frequency_hz": 0.04721740740670949,
+      "min_response": 0.47278103495784396,
+      "max_response": 1.0222554600821543
+    },
+    {
+      "frequency_hz": 0.04721987087738265,
+      "min_response": 0.6248359404244335,
+      "max_response": 1.133515601562364
+    },
+    {
+      "frequency_hz": 0.04722233434805582,
+      "min_response": 0.7736647273712877,
+      "max_response": 1.123096470391554
+    }
+  ],
+  "exact_spectrum_correlation": 0.9999578039144464,
+  "max_archived_peak_over_threshold": 0.799828062407991,
+  "uncovered_bins": 21,
+  "cases": {
+    "half_sampling": {
+      "frequency_hz": 0.023605041004416415,
+      "phase_average_exact_coverage": 0.699951630950927,
+      "half_min_response": [
+        0.5803064134464405,
+        0.1746400833046917
+      ]
+    },
+    "sampling": {
+      "frequency_hz": 0.04721248046536315,
+      "phase_average_exact_coverage": 0.09078609011795055,
+      "half_min_response": [
+        0.19065044263732028,
+        0.10133329786665285
+      ]
+    },
+    "control": {
+      "frequency_hz": 0.01299979975643815,
+      "phase_average_exact_coverage": 0.9648521331967101,
+      "half_min_response": [
+        0.9997364482332036,
+        0.9998412885691339
+      ]
+    }
+  }
+}

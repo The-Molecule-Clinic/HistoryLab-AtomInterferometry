@@ -1,0 +1,177 @@
+{
+  "astropy_version": "7.2.0",
+  "archive_reproduction_correlation": 1.0,
+  "uniform_ratio": 0.9999999576565595,
+  "max_abs_difference_after_uniform_scale": 1.4830585018155022e-28,
+  "reference_frequency_inferred_hz": 2020407298784000.0,
+  "cases": {
+    "half_sampling": {
+      "frequency_hz": 0.023605041004416415,
+      "min_response": 0.4394773456253335,
+      "max_response": 1.3457749119238733,
+      "max_astropy_api_relative_discrepancy": 1.0882202135571537e-12,
+      "archived_band": 5.141858636447919e-14,
+      "predicted_band_fast": 5.31489741532049e-14,
+      "band_ratio": 1.0336529630834248,
+      "coverage": {
+        "worst_phase/1.0": {
+          "coverage": 0.5771484375,
+          "count": 2364,
+          "trials": 4096,
+          "ci95": [
+            0.5618469407330721,
+            0.5923397816106437
+          ]
+        },
+        "worst_phase/2.0": {
+          "coverage": 0.018310546875,
+          "count": 75,
+          "trials": 4096,
+          "ci95": [
+            0.014428950043059573,
+            0.0228990033962032
+          ]
+        },
+        "best_phase/1.0": {
+          "coverage": 0.99853515625,
+          "count": 4090,
+          "trials": 4096,
+          "ci95": [
+            0.996814398749047,
+            0.9994622444334166
+          ]
+        },
+        "best_phase/2.0": {
+          "coverage": 1.0,
+          "count": 4096,
+          "trials": 4096,
+          "ci95": [
+            0.9990998000877902,
+            1.0
+          ]
+        },
+        "uniform_phase/2.0": {
+          "coverage": 0.68505859375,
+          "count": 2806,
+          "trials": 4096,
+          "ci95": [
+            0.670583430592886,
+            0.6992693537555185
+          ]
+        }
+      }
+    },
+    "sampling": {
+      "frequency_hz": 0.04721248046536315,
+      "min_response": 0.3938271557352018,
+      "max_response": 0.7703424671973859,
+      "max_astropy_api_relative_discrepancy": 2.53965185458786e-11,
+      "archived_band": 6.782410581568812e-14,
+      "predicted_band_fast": 6.733869792406104e-14,
+      "band_ratio": 0.9928431361417994,
+      "coverage": {
+        "worst_phase/1.0": {
+          "coverage": 0.860595703125,
+          "count": 3525,
+          "trials": 4096,
+          "ci95": [
+            0.8496091308059114,
+            0.8710651175650089
+          ]
+        },
+        "worst_phase/2.0": {
+          "coverage": 0.161865234375,
+          "count": 663,
+          "trials": 4096,
+          "ci95": [
+            0.15070752405728374,
+            0.17350746036251238
+          ]
+        },
+        "best_phase/1.0": {
+          "coverage": 0.99560546875,
+          "count": 4078,
+          "trials": 4096,
+          "ci95": [
+            0.9930636053261034,
+            0.9973935057687073
+          ]
+        },
+        "best_phase/2.0": {
+          "coverage": 0.64599609375,
+          "count": 2646,
+          "trials": 4096,
+          "ci95": [
+            0.6311290344558929,
+            0.660654627308368
+          ]
+        },
+        "uniform_phase/2.0": {
+          "coverage": 0.359375,
+          "count": 1472,
+          "trials": 4096,
+          "ci95": [
+            0.3446634470004554,
+            0.3742873999305753
+          ]
+        }
+      }
+    },
+    "control": {
+      "frequency_hz": 0.01299979975643815,
+      "min_response": 0.9999805446512483,
+      "max_response": 1.0002283783332397,
+      "max_astropy_api_relative_discrepancy": 2.6592979310791185e-14,
+      "archived_band": 5.302468936543548e-14,
+      "predicted_band_fast": 5.2833102300874986e-14,
+      "band_ratio": 0.9963868328725113,
+      "coverage": {
+        "worst_phase/1.0": {
+          "coverage": 0.97998046875,
+          "count": 4014,
+          "trials": 4096,
+          "ci95": [
+            0.9752106902670664,
+            0.9840469971085246
+          ]
+        },
+        "worst_phase/2.0": {
+          "coverage": 0.963623046875,
+          "count": 3947,
+          "trials": 4096,
+          "ci95": [
+            0.9574268693413599,
+            0.9691459738581644
+          ]
+        },
+        "best_phase/1.0": {
+          "coverage": 0.982666015625,
+          "count": 4025,
+          "trials": 4096,
+          "ci95": [
+            0.9781851989671004,
+            0.9864378347795205
+          ]
+        },
+        "best_phase/2.0": {
+          "coverage": 0.96435546875,
+          "count": 3950,
+          "trials": 4096,
+          "ci95": [
+            0.958214440535438,
+            0.9698220053463675
+          ]
+        },
+        "uniform_phase/2.0": {
+          "coverage": 0.9638671875,
+          "count": 3948,
+          "trials": 4096,
+          "ci95": [
+            0.9576893232114031,
+            0.9693713882131003
+          ]
+        }
+      }
+    }
+  }
+}
