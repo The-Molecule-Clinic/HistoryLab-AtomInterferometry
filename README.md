@@ -10,6 +10,14 @@ HistoryLab implements **HDX-001**, a computational protocol for cold-atom interf
 
 **Scope:** HDX-001 remains a synthetic computational protocol. Version 0.2.0 adds separate numerical and ingestion checks on published experimental data from UC Berkeley and Imperial College London (AION). It does not establish HDX-001, experimental false-discovery performance, or a discovery of new physics. External datasets are not shipped.
 
+## Related research: GW150914-like ringdown controls
+
+[![Technical report DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25646824.svg)](https://doi.org/10.5281/zenodo.25646824)
+
+The separate [HistoryLab GW Ringdown technical report (v1.0)](https://doi.org/10.5281/zenodo.25646824) studies model validity and detection sensitivity using off-source GWOSC detector noise, synthetic mode injections and numerical-relativity references. In a conditional coherent H1/L1 campaign of 360 paired controls, 3/180 null controls, 74/90 strong synthetic injections and 0/90 numerical-relativity reference injections crossed the prescribed evidence threshold. The reference injections are not a ground-truth overtone class.
+
+**Scientific admission: UNKNOWN / NOT_ADMITTED.** No observed GW150914 ringdown was fitted or astrophysical detection inferred. The Zenodo archive includes the report, recorded decision outputs, checksums and an MIT-licensed decision verifier. The report and derived outputs are CC BY 4.0; the computational GW adapter and raw/model input arrays are not distributed. This is a separate research record, not a new release of the MIT-licensed cold-atom software below.
+
 ## Public data numerical validation
 
 The [reproducible report](reports/public_data_validation_20261224/README.md) records verified data provenance and two scoped tests: 11 published Berkeley contrast observations for generic weighted least squares and information-criterion arithmetic; 11 AION CSVs with 135,686 rows (not independent experiments) for table ingestion and generic mean/error arithmetic. The results agree with independently computed numerical references. Missing domain-specific inputs are not replaced or interpreted as null outcomes.
