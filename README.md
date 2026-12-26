@@ -18,6 +18,14 @@ The separate [HistoryLab GW Ringdown technical report (v1.0)](https://doi.org/10
 
 **Scientific admission: UNKNOWN / NOT_ADMITTED.** No observed GW150914 ringdown was fitted or astrophysical detection inferred. The Zenodo archive includes the report, recorded decision outputs, checksums and an MIT-licensed decision verifier. The report and derived outputs are CC BY 4.0; the computational GW adapter and raw/model input arrays are not distributed. This is a separate research record, not a new release of the MIT-licensed cold-atom software below.
 
+## Related research: omitted-mode confounding in ringdown spectroscopy
+
+[![Technical note DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25653842.svg)](https://doi.org/10.5281/zenodo.25653842)
+
+The separate [technical note (v1.0)](https://doi.org/10.5281/zenodo.25653842) evaluates known-zero and known-coefficient ringdown controls using selected public GWOSC O1/O4 backgrounds. In one mixed known-zero control, adding competing modes reduced false support for the 221 overtone from 580/960 to 0/960 (O4) and 310/960 to 0/960 (O1); true-positive recovery at standalone SNR 6 was only 37/960 and 19/960, respectively. The median conditional projected SNR was 1.072 in a separate diagnostic. Subsequent held-out physical-mode stress tests exposed residual false support and sensitivity losses.
+
+**Scientific status: UNKNOWN / NOT_ADMITTED.** No on-source event was fitted or interpreted. The CC BY 4.0 Zenodo package provides the report, supplements, figures, derived score/count ledgers and arithmetic verification scripts, not a full independent inference replay. The closed computational adapter and raw third-party data are not distributed. This is a separate technical note, not a software release or a claim of new physics.
+
 ## Public data numerical validation
 
 The [reproducible report](reports/public_data_validation_20261224/README.md) records verified data provenance and two scoped tests: 11 published Berkeley contrast observations for generic weighted least squares and information-criterion arithmetic; 11 AION CSVs with 135,686 rows (not independent experiments) for table ingestion and generic mean/error arithmetic. The results agree with independently computed numerical references. Missing domain-specific inputs are not replaced or interpreted as null outcomes.
